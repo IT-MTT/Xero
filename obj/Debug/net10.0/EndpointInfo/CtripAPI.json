@@ -1,0 +1,814 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "CtripAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Ctrip/{Channel}/productquery/2.0/{timeStamp}/{sign}": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/{Channel}/ordercreate/2.0/{timeStamp}/{sign}": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/{Channel}/updatepassengerinfo/2.0/{timeStamp}/{sign}": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/{Channel}/querydriverlocation/2.0/{timeStamp}/{sign}": {
+      "get": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/{Channel}/ordercancel/2.0/{timeStamp}/{sign}": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/{Channel}/orderdetail/2.0/{timeStamp}/{sign}": {
+      "get": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "Channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/JNT/createorderevent/2.0/{timeStamp}/{sign}": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "parameters": [
+          {
+            "name": "timeStamp",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sign",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/ConfirmOrder": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmOrder"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmOrder"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmOrder"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/DriverInfoPush": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverInfoPush"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverInfoPush"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverInfoPush"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/DriverStatusPush": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverStatusPush"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverStatusPush"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DriverStatusPush"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/OrderComplete": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderCompleteRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderCompleteRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderCompleteRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/OrderDetails": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderDetailsRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderDetailsRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderDetailsRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/CannotService": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CannotServiceRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CannotServiceRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CannotServiceRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/PartnerCreateReplyEvent": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PartnerCreateReplyRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PartnerCreateReplyRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PartnerCreateReplyRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/MeetingPoints": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MeetingPointsRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MeetingPointsRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MeetingPointsRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ctrip/UploadAttachment": {
+      "post": {
+        "tags": [
+          "Ctrip"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UploadAttachmentRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UploadAttachmentRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UploadAttachmentRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CannotServiceRequest": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConfirmOrder": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          },
+          "pickUpLocationDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "pickUpLocationImgUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "connectTel": {
+            "type": "string",
+            "nullable": true
+          },
+          "connectTelCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "channel": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DriverInfoPush": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          },
+          "driverName": {
+            "type": "string",
+            "nullable": true
+          },
+          "driverPhone": {
+            "type": "string",
+            "nullable": true
+          },
+          "driverPhoneCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "driverPhoneLangauge": {
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleBrand": {
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleBrandDetail": {
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleColor": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DriverStatusPush": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleStatus": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "MeetingPointsRequest": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "location": {
+            "type": "string",
+            "nullable": true
+          },
+          "latitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "longitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "pickupImages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PickupImage"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OrderCompleteRequest": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OrderDetailsRequest": {
+        "type": "object",
+        "properties": {
+          "ctripPurchaseOrderID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "vendorOrderID": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PartnerCreateReplyRequest": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string",
+            "nullable": true
+          },
+          "ctripEventId": {
+            "type": "string",
+            "nullable": true
+          },
+          "ctripPurchaseOrderId": {
+            "type": "string",
+            "nullable": true
+          },
+          "eventSource": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "eventTypeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "operator": {
+            "type": "string",
+            "nullable": true
+          },
+          "pushType": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "serviceProviderId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "vendorEventId": {
+            "type": "string",
+            "nullable": true
+          },
+          "vendorOrderId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PickupImage": {
+        "type": "object",
+        "properties": {
+          "imageUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UploadAttachmentRequest": {
+        "type": "object",
+        "properties": {
+          "channel": {
+            "type": "string",
+            "nullable": true
+          },
+          "public": {
+            "type": "string",
+            "nullable": true
+          },
+          "oversea": {
+            "type": "string",
+            "nullable": true
+          },
+          "filename": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Ctrip"
+    }
+  ]
+}

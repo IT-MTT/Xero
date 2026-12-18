@@ -1,0 +1,13 @@
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\CtripAPI.exe
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\appsettings.json
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\dotnet-tools.json
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\CtripAPI.dll
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\CtripAPI.deps.json
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\CtripAPI.runtimeconfig.json
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\CtripAPI.pdb
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\STARHIVE\source\repos\CtripAPI\obj\Release\net10.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

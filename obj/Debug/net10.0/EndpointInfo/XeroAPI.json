@@ -1,0 +1,1555 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "XeroAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Xero/contacts": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/uploadattachment": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/retrievinghistory": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/AddNotes": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/SingleInvoice": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Identifier",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/Invoices": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByTypeandStatus": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Type",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByInvoiceIds": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceIdsCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByStatuses": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "StatusesCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByInvoiceNumbers": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceNumbersCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByContactIDs": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactIDsCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByContactIDsStatuses": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactIDsCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "StatusesCommaSeparated",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesSummaryOnly": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoicesByPageNumber": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PageNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/OnlineInvoiceUrl": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/CreateInvoice": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/CreateInvoicesWithFullDetail": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/CreateInvoicesWithFullDetailSummarizeErrors": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/uploadattachmentinvoice": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/DeleteADraftInvoice": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceNumber",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/VoidingAnApprovedInvoice": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceNumber",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/UpdatingInvoiceAsSent": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/SendingEmail": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoiceHistory": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/InvoiceNote": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetSinglePayment": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByPageNumberandSize": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PageNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1000
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByPaymentType": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentType",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByStatus": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsForDate": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "year",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "day",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsGreaterDate": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "year",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "day",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByInvoiceId": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByReference": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Reference",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByPaymentIds": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentId1",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "PaymentId2",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByInvoiceIds": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "InvoiceId1",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "InvoiceId2",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentsByPaymentTypeandStatus": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentType",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPayments": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutSinglePayment": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutMultiPayment": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutPaymentsorRefundsForDifferentType": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutreconciledPayment": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutMulticurrencyPayment": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/DeletePayment": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetPaymentHistory": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/AddNotestoaPayment": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "PaymentID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNote": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteNumber",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstStatus": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstDate": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Day",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Year",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstGreaterDate": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Day",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Year",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstReference": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Reference",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstContactID": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstContactName": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstContactNumber": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "ContactNumber",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstType": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Type",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotesAgainstStatusAndDate": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Year",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Day",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetCreditNotes": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetSingleCreditNote": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PostCreditNote": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PostDraftWithEnoughDetailCreditNote": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PostApprovedCreditNote": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/uploadattachmentcreditnote": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutAllocationsCreditNote": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetHistoryCreditNote": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/PutNoteCreditNote": {
+      "put": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/DeleteCreditNotesAllocations": {
+      "delete": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "CreditNoteID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "AllocationID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/ReceiveWebhook": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/LoginXero": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "State",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/LoginXeroRedirectUri": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetTokenXero": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "YOURCLIENTID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "YOURCLIENTSECRET",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Code",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetXeroConnections": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/savetenantId": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "string"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "string"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/GetXeroRefreshAccessToken": {
+      "get": {
+        "tags": [
+          "Xero"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/RemoveXeroConnections": {
+      "delete": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "connectionId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Xero/RevokeXeroToken": {
+      "post": {
+        "tags": [
+          "Xero"
+        ],
+        "parameters": [
+          {
+            "name": "yourclientid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "yourclientsecret",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "connectionId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "Xero"
+    }
+  ]
+}

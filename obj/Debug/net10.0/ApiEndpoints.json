@@ -1,0 +1,1164 @@
+[
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "AddNotes",
+    "RelativePath": "api/Xero/AddNotes",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "AddNotestoaPayment",
+    "RelativePath": "api/Xero/AddNotestoaPayment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "contacts",
+    "RelativePath": "api/Xero/contacts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "CreateInvoice",
+    "RelativePath": "api/Xero/CreateInvoice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "CreateInvoicesWithFullDetail",
+    "RelativePath": "api/Xero/CreateInvoicesWithFullDetail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "CreateInvoicesWithFullDetailSummarizeErrors",
+    "RelativePath": "api/Xero/CreateInvoicesWithFullDetailSummarizeErrors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "DeleteADraftInvoice",
+    "RelativePath": "api/Xero/DeleteADraftInvoice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "DeleteCreditNotesAllocations",
+    "RelativePath": "api/Xero/DeleteCreditNotesAllocations",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "AllocationID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "DeletePayment",
+    "RelativePath": "api/Xero/DeletePayment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNote",
+    "RelativePath": "api/Xero/GetCreditNote",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotes",
+    "RelativePath": "api/Xero/GetCreditNotes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstContactID",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstContactID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstContactName",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstContactName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstContactNumber",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstContactNumber",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstDate",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Day",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Month",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Year",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstGreaterDate",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstGreaterDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Day",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Month",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Year",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstReference",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstReference",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Reference",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstStatus",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstStatusAndDate",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstStatusAndDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Year",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Month",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Day",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetCreditNotesAgainstType",
+    "RelativePath": "api/Xero/GetCreditNotesAgainstType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Type",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetHistoryCreditNote",
+    "RelativePath": "api/Xero/GetHistoryCreditNote",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentHistory",
+    "RelativePath": "api/Xero/GetPaymentHistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPayments",
+    "RelativePath": "api/Xero/GetPayments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByInvoiceId",
+    "RelativePath": "api/Xero/GetPaymentsByInvoiceId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByInvoiceIds",
+    "RelativePath": "api/Xero/GetPaymentsByInvoiceIds",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceId1",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "InvoiceId2",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByPageNumberandSize",
+    "RelativePath": "api/Xero/GetPaymentsByPageNumberandSize",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByPaymentIds",
+    "RelativePath": "api/Xero/GetPaymentsByPaymentIds",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentId1",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PaymentId2",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByPaymentType",
+    "RelativePath": "api/Xero/GetPaymentsByPaymentType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByPaymentTypeandStatus",
+    "RelativePath": "api/Xero/GetPaymentsByPaymentTypeandStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByReference",
+    "RelativePath": "api/Xero/GetPaymentsByReference",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Reference",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsByStatus",
+    "RelativePath": "api/Xero/GetPaymentsByStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsForDate",
+    "RelativePath": "api/Xero/GetPaymentsForDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "year",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "month",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "day",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetPaymentsGreaterDate",
+    "RelativePath": "api/Xero/GetPaymentsGreaterDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "year",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "month",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "day",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetSingleCreditNote",
+    "RelativePath": "api/Xero/GetSingleCreditNote",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetSinglePayment",
+    "RelativePath": "api/Xero/GetSinglePayment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PaymentID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetTokenXero",
+    "RelativePath": "api/Xero/GetTokenXero",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "YOURCLIENTID",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "YOURCLIENTSECRET",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Code",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetXeroConnections",
+    "RelativePath": "api/Xero/GetXeroConnections",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetXeroRefreshAccessToken",
+    "RelativePath": "api/Xero/GetXeroRefreshAccessToken",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "GetInvoiceHistory",
+    "RelativePath": "api/Xero/InvoiceHistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoiceNote",
+    "RelativePath": "api/Xero/InvoiceNote",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "Invoices",
+    "RelativePath": "api/Xero/Invoices",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByContactIDs",
+    "RelativePath": "api/Xero/InvoicesByContactIDs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactIDsCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByContactIDsStatuses",
+    "RelativePath": "api/Xero/InvoicesByContactIDsStatuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactIDsCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "StatusesCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByInvoiceIds",
+    "RelativePath": "api/Xero/InvoicesByInvoiceIds",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceIdsCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByInvoiceNumbers",
+    "RelativePath": "api/Xero/InvoicesByInvoiceNumbers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceNumbersCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByPageNumber",
+    "RelativePath": "api/Xero/InvoicesByPageNumber",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesByStatuses",
+    "RelativePath": "api/Xero/InvoicesByStatuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StatusesCommaSeparated",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "Invoices",
+    "RelativePath": "api/Xero/InvoicesByTypeandStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Type",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "InvoicesSummaryOnly",
+    "RelativePath": "api/Xero/InvoicesSummaryOnly",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "LoginXero",
+    "RelativePath": "api/Xero/LoginXero",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "State",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "LoginXeroRedirectUri",
+    "RelativePath": "api/Xero/LoginXeroRedirectUri",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "OnlineInvoiceUrl",
+    "RelativePath": "api/Xero/OnlineInvoiceUrl",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PostApprovedCreditNote",
+    "RelativePath": "api/Xero/PostApprovedCreditNote",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PostCreditNote",
+    "RelativePath": "api/Xero/PostCreditNote",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PostDraftWithEnoughDetailCreditNote",
+    "RelativePath": "api/Xero/PostDraftWithEnoughDetailCreditNote",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutAllocationsCreditNote",
+    "RelativePath": "api/Xero/PutAllocationsCreditNote",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutMulticurrencyPayment",
+    "RelativePath": "api/Xero/PutMulticurrencyPayment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutMultiPayment",
+    "RelativePath": "api/Xero/PutMultiPayment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutNoteCreditNote",
+    "RelativePath": "api/Xero/PutNoteCreditNote",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutPaymentsorRefundsForDifferentType",
+    "RelativePath": "api/Xero/PutPaymentsorRefundsForDifferentType",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutreconciledPayment",
+    "RelativePath": "api/Xero/PutreconciledPayment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "PutSinglePayment",
+    "RelativePath": "api/Xero/PutSinglePayment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "ReceiveWebhook",
+    "RelativePath": "api/Xero/ReceiveWebhook",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "RemoveXeroConnections",
+    "RelativePath": "api/Xero/RemoveXeroConnections",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "connectionId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "retrievinghistory",
+    "RelativePath": "api/Xero/retrievinghistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "RevokeXeroToken",
+    "RelativePath": "api/Xero/RevokeXeroToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yourclientid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "yourclientsecret",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "connectionId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "SaveTenantId",
+    "RelativePath": "api/Xero/savetenantId",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tenantId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "SendingEmail",
+    "RelativePath": "api/Xero/SendingEmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "SingleInvoice",
+    "RelativePath": "api/Xero/SingleInvoice",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Identifier",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "UpdatingInvoiceAsSent",
+    "RelativePath": "api/Xero/UpdatingInvoiceAsSent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "uploadattachment",
+    "RelativePath": "api/Xero/uploadattachment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContactID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "uploadattachmentcreditnote",
+    "RelativePath": "api/Xero/uploadattachmentcreditnote",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CreditNoteID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "uploadattachmentinvoice",
+    "RelativePath": "api/Xero/uploadattachmentinvoice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XeroAPI.Controllers.XeroController",
+    "Method": "VoidingAnApprovedInvoice",
+    "RelativePath": "api/Xero/VoidingAnApprovedInvoice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InvoiceNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
